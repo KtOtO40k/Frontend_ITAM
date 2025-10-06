@@ -2,6 +2,12 @@
 <html>
     <head>
         <title>Визитка</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="reset.css"/>
+        <link rel="stylesheet" href="style.css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
     </head>
     <body>
         <header>
@@ -10,7 +16,7 @@
             </h1>
             <p>Студент НИТУ МИСИС, ИВТ</p>
             <img
-                src="images/Снимок экрана 2025-10-05 165315.png" width="500"
+                src="images/Снимок экрана 2025-10-05 165315.png" width="500" class = "profile-photo"
             >
         </header>
         <main>
@@ -19,9 +25,15 @@
             <h3>
                 Мои питомцы
             </h3>
-            <figure>
-                <img src="https://avatars.mds.yandex.net/i?id=7fc62cd6c2d96d1fdd1c2911f819af1f_l-4010891-images-thumbs&n=13" width="500">
-                <figcaption>Кот Мурзик</figcaption>
+            <figure class="gallery-container">
+                <div>
+                    <img src="https://avatars.mds.yandex.net/i?id=7fc62cd6c2d96d1fdd1c2911f819af1f_l-4010891-images-thumbs&n=13" class="gallery-img">
+                    <figcaption>Кот Рыжий</figcaption>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/originals/f4/fa/b7/f4fab7db8aa09153284d6f5a6a187029.jpg" class="gallery-img">
+                    <figcaption>Кот Черный</figcaption>
+                </div>
             </figure>
             <h3>
                 Мои интересы
@@ -29,9 +41,15 @@
             <p>
                 <del>Учеба</del> ,спорт, хобби
             </p>
-            <figure>
-                <img src="https://frankfurt2.apollo.olxcdn.com/v1/files/2cubdjjdzr1v3-KZ/image" width="500">
-                <figcaption>Тренажерный зал</figcaption>
+            <figure class="gallery-container">
+                <div>
+                    <img src="https://frankfurt2.apollo.olxcdn.com/v1/files/2cubdjjdzr1v3-KZ/image" class="gallery-img">
+                    <figcaption>Тренажерный зал</figcaption>
+                </div>
+                <div>
+                    <img src="https://80.img.avito.st/image/1/1.QrnGZ7a57lCozw5aziZH7ejG7FZ4zDRZkszsUnTS6lI.v9Kl5UrsJA9e4_9opgYSW0PEuzwBNfzIKFWDRU81GHo" class="gallery-img">
+                    <figcaption>Тренажерный зал</figcaption>
+                </div>
             </figure>
         </main>
             

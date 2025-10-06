@@ -1,0 +1,40 @@
+body {
+    font-family: 'Comfortaa', monospace;
+    background-image: url('https://i.pinimg.com/originals/e7/58/fe/e758fe4410dad4963e19a8dcef577fea.jpg');
+    background-repeat: no-repeat;
+    margin-left: 20px;
+
+}
+ 
+h1 {
+    font-family: 'Comfortaa', monospace;
+}
+ 
+header {
+    font-family: 'Comfortaa', monospace;
+    
+}
+.profile-photo{
+    border: 1px solid black;
+    border-radius: 16px;
+    
+}
+.gallery-img{
+    border: 1px solid black;
+    border-radius: 16px;
+    width: 500px;
+    margin-right: 20px;
+}
+.gallery-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+@media (max-width: 625px) {
+  .profile-photo {
+    width: 80%;
+  }
+  .gallery-img{
+    width: 90%;
+  }
+}
